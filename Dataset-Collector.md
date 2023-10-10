@@ -8,3 +8,5 @@ Here is what I am currently thinking this should look like:
 - perhaps the initial version runs in a CLI mode or with a text interface
 - in the next version, add a lightweight web app using flask and vue.js/tailwind (thanks keith!)
 - use sqlite to keep it simple
+
+Part of the goal here is to automate GitHub commits (ahem) but probably the best approach is to get the downloader working with multiple sources and a basic search-type feature and then get the uploader working from there.
